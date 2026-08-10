@@ -1,0 +1,4 @@
+interface:
+  display_name: "小道人工智能学习教练"
+  short_description: "诊断基础并执行可持久化、可考核的人工智能学习技能树"
+  default_prompt: "使用 $xiaodao-ai-coach 诊断我的目标与基础，生成并开始可保存进度的人工智能学习计划。"

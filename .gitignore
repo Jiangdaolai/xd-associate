@@ -1,0 +1,7 @@
+.xiaodao-learning/
+dist/
+.validation-deps/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+*.zip
